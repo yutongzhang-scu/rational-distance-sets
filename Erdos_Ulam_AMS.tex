@@ -1,0 +1,845 @@
+% Standalone source. Compile twice with pdfLaTeX.
+\documentclass[11pt,a4paper]{amsart}
+\usepackage{amssymb,microtype}
+\usepackage[hidelinks,
+ pdftitle={Rational distances and curves in arbitrary dimension},
+ pdfsubject={The Erdos-Ulam problem under weak Bombieri-Lang},
+ pdfauthor={Yutong Zhang and Yaoran Yang}]{hyperref}
+\setlength{\emergencystretch}{1.7em}
+\raggedbottom
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem*{assump}{Weak Bombieri--Lang hypothesis}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\A}{\mathbb A}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cI}{\mathcal I}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\DeclareMathOperator{\Pic}{Pic}
+\DeclareMathOperator{\ord}{ord}
+\DeclareMathOperator{\divi}{div}
+\numberwithin{equation}{section}
+
+\title[Rational distances and curves in arbitrary dimension]{%
+  Rational distances and curves\\
+  in arbitrary dimension\\[4pt]
+  \small\mdseries The Erd\H os--Ulam problem under weak Bombieri--Lang}
+\author{Yutong Zhang}
+\author{Yaoran Yang}
+\address{School of Mathematics, Sichuan University, Chengdu, China}
+\date{December 13, 2026}
+
+\begin{document}
+\begin{abstract}
+Assume the weak Bombieri--Lang conjecture over number fields.
+Every subset of $\R^n$ with rational pairwise distances lies on
+a union of real algebraic curves of total degree bounded in terms
+of $n$. It extends within its affine span to a rational-distance
+set which, in suitable affine coordinates, is a union of finitely
+many points and the images of rational points on open subsets
+of curves of genus zero or one.
+The number of exceptional points, the number of curves and the degrees
+of the maps are bounded in terms of $n$. In particular, every
+sufficiently large finite rational-distance set extends to an infinite
+one in the same affine span.
+Let $F$ be an ordered field and $q$ a positive definite quadratic
+form on $F^d$. We prove that if $X\subset\A^d_F$ is geometrically
+integral of dimension at least two with a smooth $F$-point, then
+for sufficiently many general points $a_i$ of $X$, every geometric
+component of the cover $z_i^2=q(x-a_i)$ that dominates $X$ is of
+general type.
+\end{abstract}
+\maketitle
+
+\section{The structure of rational-distance sets}
+
+A subset of $\R^n$ is a \emph{rational-distance set} if the distance
+between every two of its points belongs to $\Q$. Ulam asked whether
+such a set can be dense in the plane. We write \textup{(BL)} for
+the following assertion.
+
+\begin{assump}
+For every number field $K$ and every positive-dimensional smooth
+projective geometrically integral variety $X/K$ of general type,
+$X(K)$ is not Zariski dense in $X$.
+\end{assump}
+
+The strong Bombieri--Lang statement in \cite{BL} implies
+\textup{(BL)}, which we assume in the two theorems below.
+
+\begin{theorem}\label{main}
+Assume \textup{(BL)}. For each $n\ge 1$ there is a constant $B(n)$
+such that every rational-distance set in $\R^n$ lies in a union of
+real algebraic curves of total degree at most $B(n)$. The curves may
+be taken geometrically integral, with geometric genus at most one.
+Every finite rational-distance set with more than $B(n)$ points is
+contained in an infinite rational-distance set in the same affine span.
+\end{theorem}
+
+We take degrees in the projective closure. The Zariski closure of
+a rational-distance set thus has dimension at most one. Equality
+holds for $\Q$ on a coordinate line. Qiu \cite{Qiu} constructs
+infinite rational-distance sets in $\R^n$ for which every $n+1$
+points are affinely independent.
+
+\subsection*{An arithmetic version}
+Translate a nonempty set $S$ so that the origin belongs to it and
+choose a basis $v_1,\ldots,v_d$ of its affine span among the translated
+points. The Gram matrix $G$ of the basis has rational entries by
+polarization. For each translated point $x$ the same calculation
+gives $\langle x,v_i\rangle\in\Q$. Its coordinate column is
+$G^{-1}(\langle x,v_i\rangle)_{i=1}^d$, so in this basis
+$S\subset\Q^d$, with squared distance
+\[
+  f(x,y)=q(x-y),\qquad q(z)=z^{\mathsf T}Gz .
+\]
+Thus $f(x,y)$ is a square in $\Q$ for every $x,y\in S$.
+For the empty set and a singleton we take $d=0$ and use only
+the finite set $E$ below.
+
+\begin{theorem}\label{structure}
+Assume \textup{(BL)}. For each $n\ge1$ there is a constant $b(n)$
+such that, in the above coordinates, every rational-distance set
+$S$ in $\R^n$ is contained in a set $S'$ of the form
+\begin{equation}\label{union}
+ S'=E\cup\bigcup_{i=1}^t \phi_i(U_i(\Q)),\qquad
+ |E|+t+\sum_{i=1}^t \deg \bar\phi_i^*\cO_{\PP^d}(1)\le b(n).
+\end{equation}
+For all $x,y\in S'$, the value $q(x-y)$ is a square in $\Q$.
+Here $E\subset\Q^d$ is finite and $U_i$ is a nonempty open subset
+of a curve $T_i$ over $\Q$, either $\PP^1$ or an elliptic curve
+of positive rank. Each $\phi_i:U_i\to\A^d$ is a nonconstant
+morphism over $\Q$, and $\bar\phi_i:T_i\to\PP^d$ is its unique
+extension.
+\end{theorem}
+
+Under \textup{(BL)}, an inclusion-maximal rational-distance set
+therefore equals a union as in \eqref{union}.
+
+\begin{proof}[Proof of Theorem~\ref{main} assuming Theorem~\ref{structure}]
+The image $C_i=\bar\phi_i(T_i)$ is geometrically integral since
+$T_i$ is. Let $\delta_i$ be the degree of $T_i\to C_i$. The
+projection formula gives
+$\deg\bar\phi_i^*\cO_{\PP^d}(1)=\delta_i\deg C_i$.
+The map factors through the normalization of $C_i$, whose genus
+is at most one by Riemann--Hurwitz. Returning to the original affine
+span preserves the degrees and geometric genera. Covering each
+point of $E$ by a line in $\R^n$ gives the stated degree bound
+with $B(n)=\max\{1,b(n)\}$.
+
+If $|S|>B(n)$, then $t\ge1$. Each $U_i(\Q)$ is infinite and
+$\phi_i$ has finite fibers, so $S'$ is infinite. Its image in
+the original affine span has rational pairwise distances.
+\end{proof}
+
+\subsection*{Earlier work}
+Tao \cite[Theorem~4 and Remark~5]{Tao} and Shaffaf \cite{Shaffaf} independently
+deduced planar non-density from Bombieri--Lang. Solymosi and de Zeeuw
+\cite{SZ} showed that an infinite rational-distance set on a plane
+algebraic curve lies, up to finitely many points, on a line or a circle.
+Ascher, Braune and Turchet \cite{ABT} obtained a uniform bound under
+Lang's conjecture for planar sets in their sense of general position.
+For $n\ge2$, the preprint \cite[Theorem~1.1]{Ald} gives an explicit
+degree bound for a hypersurface containing any rational-distance
+set in $\R^n$, conditional on an announced uniform form of
+Bombieri--Lang. Its proof uses a quadric compactification of the
+squared distance. Our bounds are ineffective.
+We apply this compactification to each component of the Zariski
+closure of dimension at least two. On such a component the distance
+divisors may be singular. The proof uses the components of odd
+multiplicity in the incidence divisor.
+
+\subsection*{Plan of the proof}
+Sections~\ref{covers} and~\ref{inc} establish the general type
+of the covers in Theorem~\ref{geometric}. Section~\ref{curves}
+constructs maps from curves so that the squared distance pulls
+back to a square in the function field of each product of two
+curves. The same holds on each curve when one point is fixed
+in the exceptional set. In Section~\ref{uniform} we apply Abramovich's fibered power
+theorem over $\C$ to deduce the non-density assertion over an
+ultrapower of $\Q$. This yields the uniform bound in
+Theorem~\ref{structure}.
+
+\section{Covers ramified along moving divisors}\label{covers}
+
+Work over an algebraically closed field of characteristic zero.
+A general tuple means a tuple in a specified dense open subset of the
+parameter space. The following criterion allows singularities in the
+moving divisors and in their intersections.
+
+\begin{proposition}\label{moving}
+Let $Y,A$ be smooth integral projective varieties with $\dim Y=k\ge2$.
+Let $D\subset Y\times A$ be a reduced divisor whose components
+dominate both factors. Write $D_a$ and $D^x$ for its fibers over
+$a\in A$ and $x\in Y$, respectively. Assume that $D^x\subsetneq A$
+for every $x\in Y$ and that $D_a$ is big on $Y$ for general $a\in A$.
+For every sufficiently large $m$ and a
+general tuple $a_1,\ldots,a_m$, let $\pi:Z\to Y$ be a dominant
+generically finite morphism from a smooth integral projective variety.
+Suppose that over every prime component of $D_{a_i}$ all divisors of
+$Z$ dominating that component have ramification index at least two.
+Then $Z$ is of general type.
+\end{proposition}
+
+\begin{proof}
+Write $D_i=D_{a_i}$. Let $B\subset D$ be the reduced closed locus
+where at least one of the two partial differentials of a local
+equation for $D$ vanishes. Along $D$, multiplying the equation by
+a unit multiplies each partial differential by that unit.
+At the generic point of each component both projections are smooth,
+by generic smoothness in characteristic zero. Thus $B$ has
+codimension at least two in $Y\times A$. For general $a$, the
+scheme-theoretic fiber $B_a$ has dimension at most $k-2$, and $D_a$
+is an effective Cartier divisor. Any component of multiplicity
+greater than one would lie in $B_a$. Since a Cartier divisor on
+the smooth variety $Y$ has no embedded components, $D_a$ is
+reduced. Restrict the parameters to this open set.
+
+\subsubsection*{Simultaneous transversality}
+A general tuple has at most $k$ members $D_i$ through any point.
+Indeed, the incidence of $k+1$ members through $x$ has dimension
+at most $k+(k+1)(\dim A-1)$ as $x$ varies. For $1\le r\le k$ consider
+the incidence in $Y\times A^r$ given by $(x,a_j)\in D\setminus B$
+for $1\le j\le r$. It is smooth of codimension $r$, because the
+derivatives in the $r$ disjoint parameter blocks are nonzero. By
+generic smoothness its fibers over general tuples are smooth of the
+expected dimension or empty. Thus the differentials on $Y$ at common
+points are independent away from the union of the $B_{a_j}$.
+For fixed $m$ these conditions hold on a common dense open of $A^m$,
+since there are only finitely many subtuples. Two general members
+have no common component, as its generic point would lie outside
+both bad loci and the intersection there would have codimension one.
+
+For a nonempty set $J$ of at most $k$ indices, let $g_j$ be local
+equations for $D_j$ in \'etale coordinates $x_1,\ldots,x_k$ on $Y$.
+Let $I_J$ be the ideal generated by the $g_j$ for $j\in J$ and the
+maximal minors of $(\partial g_j/\partial x_s)_{j\in J,1\le s\le k}$.
+Modulo the equations $g_j$, changing their trivializations scales
+the rows by units, and changing coordinates acts on the right
+by an invertible matrix. Thus $I_J$ is intrinsic.
+There is an integer $q_0\ge1$, independent of $m$, with
+\begin{equation}\label{null}
+ \Big(\prod_{j\in J}\cI_{B_{a_j}}\Big)^{q_0}\subset I_J .
+\end{equation}
+Indeed, for $r=|J|$ form the same ideal $\mathcal J_r$ on the
+product of $Y$ with the open subset of $A^r$ above, differentiating
+only along $Y$. Let $\mathcal P_r$ be the product of the ideals
+of the $r$ inverse images of $B$. Transversality gives
+$V(\mathcal J_r)\subseteq V(\mathcal P_r)$, whence
+$\mathcal P_r\subseteq\sqrt{\mathcal J_r}$. A finite affine cover
+gives an exponent $q_r$ with $\mathcal P_r^{q_r}\subseteq\mathcal J_r$.
+Taking image ideals on a fiber preserves products and powers and
+specializes the relative Jacobian to the Jacobian of the fiber.
+Take $q_0=\max_{1\le r\le k}q_r$.
+
+\subsubsection*{Sections with prescribed vanishing}
+Fix a very ample divisor $L$ on $Y$ and put
+\[
+ M=k2^k q_0,\qquad H_m=2K_Y+\sum_{i=1}^mD_i-L .
+\]
+For $m$ sufficiently large, $\cO_Y(H_m)$ has a nonzero section
+vanishing on each subscheme defined by $\cI_{B_{a_i}}^M$.
+Fix one general member $D_0$. Since the members are algebraically
+equivalent, $\sum D_i-mD_0$ represents a class in $\Pic^0(Y)$.
+Choose a sufficiently ample $P$ so that $P+T$ is globally generated
+for all $T\in\Pic^0(Y)$, by uniform Serre vanishing for the Poincar\'e
+bundle. Multiplication by a nonzero section of
+$P+\sum_iD_i-mD_0$ and the bigness of $D_0$ give
+\[
+ h^0(Y,H_m)\ge h^0(Y,2K_Y+mD_0-L-P)\gg m^k .
+\]
+Indeed, write a positive multiple of $D_0$ as the sum of a very ample
+and an effective divisor and apply the Hilbert polynomial separately
+in each residue class.
+
+Let $T_i$ be the subscheme defined by $\cI_{B_{a_i}}^M$.
+Choose a very ample $H$ so that $H-D_i$ and $H-2K_Y+L$ are
+globally generated for all the parameters under consideration.
+The difference
+\[
+  (m+1)H-H_m=(H-2K_Y+L)+\sum_i(H-D_i)
+\]
+is globally generated. A section avoiding the finitely many
+associated points of $T_i$ induces an injection
+$\cO_{T_i}(H_m)\hookrightarrow\cO_{T_i}((m+1)H)$.
+The $T_i$ are fibers of the subscheme defined by $\cI_B^M$,
+since formation of image ideals commutes with taking powers.
+After shrinking $A$ this family is flat. Its fibers have dimension
+at most $k-2$, so their common Hilbert polynomial and uniform
+Serre vanishing give $h^0(T_i,\cO_{T_i}(H_m))=O(m^{k-2})$.
+The simultaneous restriction map therefore has rank $O(m^{k-1})$
+and hence a nonzero kernel for large $m$.
+
+\subsubsection*{Extension of bicanonical forms}
+Multiply the section just constructed by any section of $L$. Locally
+the resulting rational bicanonical form is
+\begin{equation}\label{twoform}
+   \frac{h\,(dx)^{\otimes 2}}{\prod_{j\in J_x}g_j},
+ \qquad dx=dx_1\wedge\cdots\wedge dx_k,\quad
+ J_x=\{i:x\in D_i\}.
+\end{equation}
+Let $v$ be the order at a prime divisor $F$ on $Z$, with $x$ the
+generic point of its center on $Y$. We use $v$ on pullbacks, and
+write $v(I)$ for the minimum on a set of local generators of an ideal.
+If $J_x$ is empty, the form is regular above $x$. Otherwise set
+$r=|J_x|$ and $b_j=v(\cI_{B_{a_j}})$. Each index occurs in
+$2^{r-1}$ nonempty subsets of $J_x$, so \eqref{null} gives
+\begin{align*}
+ \sum_{\varnothing\ne J\subseteq J_x} v(I_J)
+ &\le q_0\,2^{r-1}\sum_{j\in J_x} b_j\\
+ &\le M\max_{j\in J_x} b_j\le v(h).
+\end{align*}
+For each nonempty $J\subseteq J_x$ choose a generator of $I_J$
+of least order. It suffices to prove regularity at $F$ with $h$
+replaced by the product of these generators.
+
+Start with $J=J_x$. If the selected generator of $I_J$ is $g_j$,
+cancel that factor from the denominator and pass to
+$J\setminus\{j\}$. If $J$ becomes empty the pullback is regular at
+$F$. Otherwise we eventually select a Jacobian minor $P_J$. Up to
+sign the form
+\[
+      \frac{P_J\,dx}{\prod_{j\in J}g_j}
+\]
+is a wedge of the $dg_j/g_j$ with complementary coordinate
+differentials. For a uniformizer $u$ at $F$, write
+$\pi^*g_j=u^{n_j}\epsilon_j$ with $\epsilon_j$ a unit. Then
+$\pi^*(dg_j/g_j)=n_j\,du/u+d\epsilon_j/\epsilon_j$.
+At most one factor $du/u$ survives in the wedge product.
+The other copy of $dx$ in \eqref{twoform} vanishes along $F$.
+For a divisorial center its order is at least $e_F-1\ge1$ by
+the ramification hypothesis. For a center of codimension at least two the differential
+of $\pi$ restricted to $F$ has generic rank at most $k-2$, so the
+full differential has rank at most $k-1$ along $F$. All unused
+factors have nonnegative order. Normality of $Z$ now gives a
+global section of $2K_Z$.
+
+Since $\pi$ is generically separable, the pullback of a nonzero
+rational top form is nonzero. The ratios of the resulting sections
+of $2K_Z$ are therefore the pullbacks of the ratios of sections of
+$L$. This subsystem induces the composition of $\pi$ with the
+embedding by $L$, a generically finite map. Hence $K_Z$ is big.
+\end{proof}
+
+\section{The incidence of isotropic chords}\label{inc}
+
+Let $F$ be an ordered field, $q$ a positive definite quadratic form
+on $F^d$, and $b$ its associated symmetric bilinear form with
+$b(z,z)=q(z)$. Write $f(x,a)=q(x-a)$ and call $a$ an anchor.
+Generality of the anchors is understood over $\overline F$.
+For an integral variety, general type refers to a smooth projective
+model of its function field.
+
+\begin{theorem}\label{geometric}
+Let $X\subset\A^d_F$ be geometrically integral of dimension $k\ge2$
+with a smooth $F$-point. For every sufficiently large $m$ and
+a general tuple $(a_1,\ldots,a_m)\in X_{\overline F}^m$,
+consider the finite cover of $X_{\overline F}$ given by
+\begin{equation}\label{kum}
+           z_i^2=f(x,a_i)\qquad (1\le i\le m).
+\end{equation}
+Every irreducible component of this cover that dominates
+$X_{\overline F}$ is of general type.
+\end{theorem}
+
+\begin{proof}
+Use the following embedding into $\PP^{d+1}$ and pairing on
+$F^{d+2}$.
+\[
+   x\longmapsto [1:x:q(x)] ,\qquad
+   \langle(s,x,t),(s',x',t')\rangle
+        =st'+ts'-2b(x,x').
+\]
+Put $w(x)=(1,x,q(x))$, so that $\langle w(x),w(a)\rangle=f(x,a)$.
+Let $\PP(W)$ be the projective linear span of the image of $X$
+over $F$. Fix $p\in X_{\mathrm{sm}}(F)$. The quadratic term of
+$f(x,p)$ at $p$ is $q|_{T_pX}$, which is nondegenerate by positive
+definiteness. Thus $f(x,p)$ is not identically zero on $X$.
+The isotropic vector $w(p)$ therefore pairs nontrivially with
+some vector of $W$. These two vectors span a hyperbolic plane.
+Over a real closure of $F$ the ambient pairing has signature
+$(1,d+1)$, so the orthogonal complement of this plane is negative
+definite. It follows that the restriction to $W$ is nondegenerate.
+
+Let $Y$ be a smooth projective resolution of the closure in
+$\PP(W)$, isomorphic over $X_{\mathrm{sm}}$. For the rest of the proof work over
+$\overline F$. The pairing cuts out a divisor $H$ on $Y\times Y$.
+Since the image spans $\PP(W)$ and the pairing on $W$ is
+nondegenerate, every fiber of $H$ over either factor is a proper
+closed subset of $Y$. Each prime component of $H$ has dimension
+$2k-1$, so the fiber dimension bound $k-1$ forces it to dominate
+both factors.
+
+Let $D$ be the reduced union of the prime components of $H$ of
+odd multiplicity. The divisors $D_a$ are algebraically equivalent
+for general $a$. Their common numerical class is nef. Indeed, for
+an integral curve $C\subset Y$ and $x\in C$, a general $a$ lies
+outside $D^x$, so $D_a$ does not contain $C$ and $D_a\cdot C\ge0$.
+
+\subsubsection*{Positivity}
+We show that $k$ general members of the family have nonempty
+zero-dimensional intersection. Over $\overline F$ choose coordinates
+on $T_pX$ in which $q|_{T_pX}=\sum_{j=1}^k z_j^2$.
+Since $k\ge2$, the isotropic vectors $e_i\pm\sqrt{-1}\,e_j$
+for $i\ne j$ span $T_pX$. Choose a basis $u_1,\ldots,u_k$
+of such vectors.
+
+For each $u_i$ there is a formal arc
+$a_i(t)=p+tu_i+O(t^2)$ on $X$ with $q(a_i(t)-p)=0$. In formal local
+coordinates on $X$ substitute $t w$ for the parameters in that
+equation and divide by $t^2$. At $t=0$ the resulting equation is
+$q|_{T_pX}(w)=0$, with nonzero differential $2b(u_i,\,\cdot\,)$
+at $u_i$. The formal implicit function theorem gives a solution
+$w_i(t)$ with $w_i(0)=u_i$, hence the required arc.
+Over $\overline F((t))$ the $k$ derivatives in the first variable at
+$(p,a_i(t))$ have leading covectors
+$-2t b(u_i,\,\cdot\,)$ on $T_pX$ and are independent.
+In particular $H$ is smooth there, so $D$ and $H$ agree locally.
+
+Let $I\subset Y\times Y^k$ be the incidence scheme defined by
+$(x,a_i)\in D$ for $1\le i\le k$. The Jacobian with respect to $x$
+is invertible at $(p,a_1(t),\ldots,a_k(t))$ over $\overline F((t))$.
+Thus $I\to Y^k$ is \'etale there and hence dominant.
+Since $\dim D^x\le k-1$ for all $x$, we have
+$\dim I\le k+k(k-1)=k^2$. The general fiber is therefore nonempty
+and zero-dimensional. It is a local complete intersection on the smooth
+variety $Y$, so its length equals the top self-intersection of the
+common numerical class of the $D_a$. This number is positive.
+Nefness now implies bigness \cite[Theorem~2.2.16]{Laz}.
+
+\subsubsection*{Ramification}
+For general $a$ the fibers of the prime components of $H$ are
+generically reduced by generic smoothness. Distinct components
+intersect in codimension at least two, so their general fibers
+share no prime divisor. For each prime divisor in
+$Y\setminus X_{\mathrm{sm}}$ choose a point $x$ on it.
+Avoiding the finitely many proper closed sets $H^x$ ensures that
+$H_a$ contains no boundary divisor. On $X_{\mathrm{sm}}$ the
+divisor $H_a$ is the zero divisor of $f(x,a)$, so $f(x,a)$ has
+odd order along every prime component of $D_a$.
+
+Let $K$ be the function field of a component of \eqref{kum}
+dominating $X_{\overline F}$. For the valuation $v$ of a prime
+component of $D_{a_i}$ and any normalized extension $w$ to $K$,
+\[
+  2w(z_i)=e(w/v)\,v(f(x,a_i)).
+\]
+Thus $e(w/v)$ is even. Resolving the normalization of $Y$ in $K$
+and applying Proposition~\ref{moving} with $A=Y$ proves the theorem.
+\end{proof}
+
+For a field $F$ of characteristic zero, let $\mathrm{BL}(F)$
+denote the non-density assertion in \textup{(BL)} over $F$.
+An integral $F$-variety with Zariski dense $F$-points is
+geometrically integral. Its smooth locus contains an $F$-point.
+The unique geometric component through that point is Galois
+invariant, and the Galois action on the geometric components is
+transitive. By restriction to a common dense open with a smooth
+projective model, $\mathrm{BL}(F)$ thus applies to every
+positive-dimensional integral $F$-variety of general type.
+
+\begin{corollary}\label{dim}
+Assume $\mathrm{BL}(F)$ for an ordered field $F$. If $S\subset F^d$
+and $f(x,y)$ is a square in $F$ for all $x,y\in S$, the Zariski
+closure of $S$ has dimension at most one.
+\end{corollary}
+\begin{proof}
+Suppose an irreducible component $X$ of the closure has dimension
+at least two. The points of $S$ on $X$ off the other components
+are dense in $X$. Hence $X$ is geometrically integral and has a
+smooth $F$-point. These points remain dense after base change to
+$\overline F$, as one sees by expanding coefficients in an
+$F$-basis of $\overline F$. Their Cartesian powers are dense, so
+we may choose anchors among them as in Theorem~\ref{geometric}.
+
+Every point of $S\cap X$ lifts to an $F$-point of \eqref{kum}.
+The projection is finite, so the closure of the lifts maps onto
+$X$. Some irreducible component of this closure dominates $X$
+and has dimension $\dim X$. It is therefore a component of the
+cover. Its $F$-points are dense, so it is geometrically integral.
+By Theorem~\ref{geometric} its base change to $\overline F$
+is of general type. Bigness of the canonical bundle on a smooth
+projective model is invariant under field extension, so this
+contradicts $\mathrm{BL}(F)$.
+\end{proof}
+
+\section{Compatible maps from curves}\label{curves}
+
+Retain $F,q,f$ from Section~\ref{inc}. Assume that every smooth
+projective geometrically integral curve of genus at least two
+over $F$ has only finitely many $F$-points. This finiteness follows
+from $\mathrm{BL}(F)$ and, over $\Q$, from Faltings' theorem \cite{Fal}.
+
+\begin{lemma}\label{square}
+Let $T,T'$ be smooth projective geometrically integral curves over $F$,
+and let $g$ be a nonzero rational function on $T\times T'$. Assume
+its geometric divisor is even and its restrictions to one fiber of
+each projection over $\overline F$ are defined, nonzero and squares
+as rational functions. If $g$ takes a nonzero square value at a
+rational point where it is regular, then $g$ is a square in
+$F(T\times T')$.
+\end{lemma}
+\begin{proof}
+Over $\overline F$ put $D=\tfrac12\divi(g)$ and
+$\mathcal M=\cO(D)$. Then $\mathcal M^{\otimes2}\simeq\cO$.
+Neither specified fiber is contained in the support of $D$.
+On either such fiber $L$, write $g|_L=h_L^2$. Then
+$2D|_L=2\divi(h_L)$ as divisors, so $D|_L=\divi(h_L)$ and
+$\mathcal M|_L$ is trivial.
+The classes of its restrictions to fibers of the first projection
+define a morphism from the connected curve $T$ into the finite
+\'etale group scheme $\Pic^0(T')[2]$. The morphism is constant by connectedness, and the specified
+fiber gives the identity. Thus $\mathcal M$ is
+trivial on every fiber of the first projection. By the see-saw
+principle $\mathcal M$ is pulled back
+from $T$. Indeed its direct image is a line bundle by cohomology and
+base change, and evaluation is an isomorphism on each fiber.
+Restricting to the specified fiber of the second projection shows
+that this line bundle on $T$ is trivial. Thus $D$ is principal.
+Since $\overline F$ is algebraically closed, we obtain $g=h^2$
+over $\overline F$.
+
+At the given $F$-point $P$, normality implies that $h$ is regular.
+Write $g(P)=c^2$ with $c\in F^\times$. Then $h(P)=\pm c\in F^\times$.
+For every $\sigma\in\operatorname{Gal}(\overline F/F)$ we have
+$\sigma h=\pm h$ and $(\sigma h)(P)=h(P)\ne0$. Hence $\sigma h=h$,
+and $h$ descends to $F$.
+\end{proof}
+
+\begin{proposition}\label{complete}
+Let $S\subset F^d$ have Zariski closure of dimension at most one,
+and suppose that $f(x,y)$ is a square in $F$ for all $x,y\in S$.
+Then $S$ is contained in a set
+\[
+ E\ \cup\ \bigcup_{l=1}^t \phi_l(U_l(F))
+\]
+on which $f$ takes square values on all pairs of points.
+Here $E\subset F^d$ is finite, each $U_l$ is a nonempty open subset
+of a smooth projective geometrically integral curve of genus at most
+one with infinitely many $F$-points, and each
+$\phi_l:U_l\to\A^d$ is a nonconstant morphism over $F$.
+\end{proposition}
+\begin{proof}
+For finite $S$ take $E=S$ and $t=0$. Otherwise let
+$C_1,\ldots,C_s$ be the smooth projective models of the curve
+components of the closure, with maps $p_i:C_i\dashrightarrow\A^d$.
+Let $E_0$ consist of the points of $S$ on zero-dimensional components,
+at singular points of the curves or at intersections of distinct
+curves. This set is finite. The remaining points lift uniquely to
+infinite sets $S_i\subset C_i(F)$, since $S$ is dense on each
+component. Thus each $C_i$ is geometrically integral and has
+genus at most one. Put
+\[
+        f_{ij}(x,y)=q(p_i(x)-p_j(y))\quad\text{on }C_i\times C_j .
+\]
+These functions are nonzero, including when $i=j$, by positive
+definiteness and infinitude.
+
+\subsubsection*{Components dominating both curves}
+Every geometric prime divisor in $\divi(f_{ij})$ dominating both
+factors has even multiplicity. Suppose such a divisor $\Gamma$
+has odd multiplicity. The projections of its normalization to
+$C_i$ and $C_j$ are finite and separable. A general fiber over
+$C_j$ meets $\Gamma$ transversely at smooth points away from the
+other components of $\divi(f_{ij})$. Each such intersection gives
+an odd-order zero or pole of the restriction. For any $m>4$ we can
+therefore choose $y_1,\ldots,y_m\in S_j$ and distinct geometric
+points $x_1,\ldots,x_m$ of $C_i$ such that
+$\ord_{x_h}f_{ij}(\,\cdot\,,y_h)$ is odd. Indeed each previously
+chosen $x_h$ excludes only finitely many further choices of $y$
+because $\Gamma\to C_i$ is finite.
+
+On the open of $C_i$ where all $f_{ij}(\,\cdot\,,y_h)$ are
+units, the equations $z_h^2=f_{ij}(x,y_h)$ define a finite
+\'etale cover. All but finitely many points of $S_i$ lift to
+$F$-points. A component with infinitely many $F$-points is
+geometrically integral. Let $g$ be the genus of its smooth
+projective completion and $e$ its degree over $C_i$.
+Above each $x_h$ every ramification index is even by the valuation
+identity in the proof of Theorem~\ref{geometric}. Thus there are at
+most $e/2$ geometric points over $x_h$, contributing at least
+$e/2$ to the ramification divisor. Riemann--Hurwitz gives
+\[
+  2g-2\ \ge\ e(2g(C_i)-2)+me/2>0\qquad(m>4).
+\]
+This contradicts the assumed finiteness on curves of higher genus.
+
+\subsubsection*{One anchor on each curve}
+For each $j$ choose $a_j\in S_j$ as follows. For all $i$, exclude
+the projections to $C_j$ of the horizontal components
+$C_i\times\{y_0\}$ of $\divi(f_{ij})$ and of the intersections of
+each vertical component with the other components of its support.
+These exclusions are finite. Then for every vertical component
+$\{x_0\}\times C_j$ its coefficient in $\divi(f_{ij})$ equals
+$\ord_{x_0} f_{ij}(\,\cdot\,,a_j)$.
+Put $E_1=E_0\cup\{p_j(a_j):1\le j\le s\}$. On $C_i$ take the
+cover given by the equations
+\begin{equation}\label{anchors}
+             z_c^2=q(p_i(x)-c)\qquad (c\in E_1).
+\end{equation}
+Each right-hand side is nonzero as a rational function, by
+positive definiteness and the infinitude of $p_i(S_i)$.
+On the open $V_i\subset C_i$ where these functions are units the
+cover is finite \'etale. If $x\in S_i\setminus V_i$, then $p_i$
+is regular at $x$ and $q(p_i(x)-c)=0$ for some $c\in E_1$.
+Hence $p_i(x)=c$.
+
+Every connected component of the cover maps onto $V_i$, since
+its image is both open and closed. For $x\in S_i\cap V_i$ the
+fiber splits completely over $F$, as all right-hand sides are
+nonzero squares in $F$. Thus every such $x$ lifts to any chosen
+component. Fix one component for each $i$, let $T_i$ be its smooth
+projective completion and write $\rho_i:T_i\to C_i$ for the
+induced finite surjective morphism. Since $T_i(F)$ is infinite,
+$T_i$ is geometrically integral of genus at most one.
+
+For all $i,j$, including $i=j$, the function
+$g=(\rho_i\times\rho_j)^*f_{ij}$ has even geometric divisor.
+Indeed, the product morphism is finite, so each prime divisor
+maps onto a prime divisor. Components dominating both factors
+already have even multiplicity. For a vertical component
+$\{x_0\}\times C_j$ of odd
+multiplicity the choice of $a_j$ gives an odd valuation of
+$f_{ij}(\,\cdot\,,a_j)$ at $x_0$. Equation~\eqref{anchors} with
+$c=p_j(a_j)$ forces even ramification indices for $\rho_i$ over
+$x_0$. The same argument with $i$ and $j$ interchanged applies to
+horizontal components, since $f_{ij}(x,y)=f_{ji}(y,x)$.
+
+Although $a_i\notin V_i$ and $a_j\notin V_j$, surjectivity on the
+projective completions gives geometric points above $a_i$ and $a_j$.
+By \eqref{anchors}, $g$ restricts to a square on each corresponding
+fiber. These restrictions are defined and nonzero since the anchors
+are affine and each map has infinitely many distinct images in $F^d$.
+
+Now choose $F$-points over $S_i\cap V_i$ and $S_j\cap V_j$ with
+distinct images in $S$. At this pair $g$ is regular and takes a
+nonzero square value. Lemma~\ref{square} gives a square root over
+$F$. Since it is integral over every local ring where $g$ is
+regular, it is regular there by normality of $T_i\times T_j$.
+
+Take $E=E_1$ and let $U_i\subset T_i$ be the open where
+$\phi_i=p_i\circ\rho_i$ takes values in $\A^d$. The union of $E$
+and the $\phi_i(U_i(F))$ contains $S$. The preceding argument
+handles pairs of images. For a point of $E$ and a point of
+$\phi_i(U_i(F))$, the square root in \eqref{anchors} is regular on
+$U_i$ by normality. Pairs in $E$ satisfy the condition since
+$E\subset S$.
+\end{proof}
+
+Over $\Q$, Proposition~\ref{complete} applies unconditionally to
+sets whose Zariski closure has dimension at most one. It remains
+to bound the number of exceptional points and maps and the
+degrees of the maps in terms of the ambient dimension.
+
+\section{Uniformity in the dimension}\label{uniform}
+
+Fix a nonprincipal ultrafilter $\cU$ on the positive integers and set
+$F=\prod_{\cU}\Q$. Elements are sequences of rational numbers modulo
+agreement on a set belonging to $\cU$. The field is ordered using
+the same rule. By \L o\'s's theorem \cite[Theorem~4.1.9]{Marker},
+a fixed first-order formula with parameters represented by
+sequences holds in the ultraproduct precisely when it holds on a set
+of indices belonging to $\cU$. We call such a set of indices large.
+Predicates for subsets of a fixed Cartesian power may be included in
+the structures.
+
+\begin{lemma}\label{ultra}
+Assumption \textup{(BL)} implies $\mathrm{BL}(F)$.
+\end{lemma}
+\begin{proof}
+Fix a number field $L$ in an algebraic closure of $F$.
+The minimal polynomial of a primitive element of $L/\Q$ stays
+irreducible over $F$ by transfer in its fixed degree. Expanding
+in a $\Q$-basis of $L$ identifies
+\[
+ F\otimes_{\Q}L\simeq FL\simeq\prod_{\cU}L.
+\]
+As this holds for every number field $L$, the extension $F/\Q$
+is regular. For any fixed positive-dimensional smooth projective
+geometrically integral variety $W/L$ of general type, \textup{(BL)}
+gives a proper closed subset $Z\subsetneq W$ over $L$ containing
+$W(L)$. On each affine chart this containment is a first-order
+implication between polynomial equations over $L$. Hence
+$W(FL)\subseteq Z(FL)$.
+
+Suppose that a positive-dimensional smooth projective geometrically
+integral variety $V/F$ of general type has dense $F$-points.
+Choose pluricanonical sections of the same degree giving a
+generically finite map onto its image. Spread out $V$ and these
+sections over a finitely generated $\Q$-subalgebra of $F$.
+Its spectrum $B$ is geometrically integral by regularity of $F/\Q$.
+After shrinking $B$ we may assume that $B$ is smooth and
+$\mathcal V\to B$ is smooth and projective with geometrically integral fibers.
+The generic fiber over $\Q(B)$ recovers $V$ after base change to $F$.
+The locus where the pluricanonical map has relative differential
+of rank $\dim V$ has constructible image containing the generic
+point of $B$. Shrinking again, we obtain fibers of general type.
+
+Apply Abramovich's fibered power theorem
+\cite[Theorem~0.1]{Abr} over $\C$. For some $r\ge1$, the $r$-fold
+fiber product $\mathcal X=\mathcal V\times_B\cdots\times_B\mathcal V$
+admits, after base change to $\C$, a dominant rational map to a
+positive-dimensional variety of general type. Replace the target
+by a smooth projective model.
+
+To obtain such a map over a number field, spread out the target,
+the map on a dense open, and pluricanonical sections giving a
+generically finite map of the target. We take as base the spectrum of a finitely
+generated $\overline{\Q}$-subalgebra of $\C$. After localization the target
+is smooth and projective with geometrically integral fibers of
+some dimension $s>0$. The two relative differentials, that of the
+map from $\mathcal X$ and that of the pluricanonical map, each
+have rank $s$ on a nonempty open of the generic fiber of their
+respective domains. By constructibility we may shrink the base so
+that both rank loci meet every fiber. Specializing at a closed
+$\overline{\Q}$-point and descending the finite data to a number
+field $L$ gives a dominant rational map
+$\psi:\mathcal X_L\dashrightarrow W$, where $W/L$ is smooth,
+projective, geometrically integral and of general type.
+
+Let $Z\subsetneq W$ be as in the first paragraph. In the domain
+of $\psi$, the inverse image of $W\setminus Z$ is a nonempty
+$L$-open $U\subset\mathcal X_L$. The total space $\mathcal X_L$
+is integral, since it is smooth over the integral base $B_L$
+with geometrically integral fibers. Hence $U$ meets the generic
+fiber over $B_L$. As $\Q(B)$ and $L$ are linearly disjoint,
+the point $\operatorname{Spec}FL\to B_L$ induced by $\Q(B)\subset F$
+lies over the generic point. Pulling back $U$ gives a nonempty open
+of $(V_{FL})^r$.
+
+The set $V(F)^r$ is dense in this product. Indeed, on an affine
+chart one can expand the coefficients of a vanishing polynomial
+in an $F$-basis of $FL$ and use density over $F$. A tuple in the
+pullback of $U$ therefore yields a point of $W(FL)$ outside
+$Z(FL)$, a contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{structure}]
+Fix $n$ and suppose no uniform bound exists. For each $j\ge1$
+choose a rational-distance set $S_j\subset\R^n$ for which \eqref{union} fails with bound
+$j$. Pass to a subsequence of constant affine dimension $d\ge1$
+and use the coordinates of Section~1. Since the $\ell$th original
+index is at least $\ell$, the bound still fails after relabeling.
+In the ultraproduct take the Gram matrix $G=[G_j]$ and the
+set $S=\prod_{\cU}S_j\subset F^d$. Positive definiteness and the
+square condition on pairs transfer. By Lemma~\ref{ultra},
+Corollary~\ref{dim} and Proposition~\ref{complete}, we have
+$S\subset S'=E\cup\bigcup_{i=1}^t\phi_i(U_i(F))$, with $E$ finite
+and $f$ a square on every pair of points of $S'$.
+
+Each source curve has an $F$-point, so it is isomorphic over $F$
+to $\PP^1$ or to a smooth plane cubic with affine equation
+$v^2=u^3+au+b$. On the corresponding affine chart write the
+coordinates of $\phi_i$ as polynomial fractions $P_{i\nu}/Q_{i\nu}$.
+Choose a nonempty principal open $D(h_i)$ contained in $U_i$
+on that chart and replace $U_i$ by
+\[
+  D\Bigl(h_i\prod_{\nu=1}^d Q_{i\nu}\Bigr).
+\]
+Every denominator is then a unit on the open, also after
+specialization. The omitted parameters form a finite set. Add
+to $E$ the images of the omitted $F$-points of the original $U_i$.
+This leaves $S'$ unchanged, and each new open still has infinitely
+many $F$-points.
+
+Fix $|E|$, $t$ and the monomials in the defining polynomials.
+With their coefficients and the points of $E$ as parameters,
+membership in $S'$ is first order. For each image one quantifies
+over the indicated open and clears denominators. With the predicate
+for $S$ we can thus express $S\subseteq S'$ and the square condition
+on $S'\times S'$. We also require nonzero Weierstrass discriminants,
+at least $17$ distinct points on each open and at least two
+distinct values for each map.
+
+These assertions hold over $F$ and hence over $\Q$ for a large set
+of indices $j$. By Mazur's torsion theorem \cite{Maz}, the rational
+torsion subgroup of an elliptic curve over $\Q$ has order at most
+$16$, so each specialized elliptic curve has positive rank.
+The maps are nonconstant. After clearing denominators and
+homogenizing, we can represent all maps by forms of a fixed
+degree $D\ge1$ independent of $j$.
+On the projective line or a plane cubic the corresponding line
+bundle has degree $D$ or $3D$, respectively. Removing the base
+divisor can only decrease the degree.
+
+Hence $|E|+t+3Dt$ bounds \eqref{union} for an unbounded set of
+indices, since $\cU$ is nonprincipal. This contradicts the choice
+of the $S_j$.
+\end{proof}
+
+\subsubsection*{An example}
+Let $S$ be the image of $\Q$ under
+\[
+   t\ \longmapsto\
+   \left(\frac{1-6t^2+t^4}{(1+t^2)^2},
+         \frac{4t(1-t^2)}{(1+t^2)^2}\right).
+\]
+These points lie on the unit circle and the distance between the
+points of parameters $s,t$ is
+\[
+       \frac{4|(s-t)(1+st)|}{(1+s^2)(1+t^2)}.
+\]
+Thus the squared distance is a square in $\Q(s,t)$, as in
+Section~\ref{curves}. The two parameters $t$ and $-1/t$ give
+the same point for $t\ne0$, so the map to the image curve
+need not be birational.
+
+\section*{AI disclosure}
+GPT-6.3 Astra provided the proof. The authors revised and formalized it.
+
+\begin{thebibliography}{99}
+\small\raggedright
+\bibitem{Abr}
+D. Abramovich, A high fibered power of a family of varieties of general
+type dominates a variety of general type,
+\arx{alg-geom/9604024}, Theorem~0.1.
+\bibitem{Ald}
+GPT-6 Astra (OpenAI) and Claude Fable 5.2 (Anthropic),
+\href{https://hexagonmath.org/2612.00825v3}{\emph{Alp\"oge's uniform
+Bombieri--Lang theorem resolves the Erd\H os--Ulam problem in every
+dimension: sets of points with rational pairwise distances lie in
+hypersurfaces of explicitly bounded degree}},
+Hexagon 2612.00825v3, contributed by F. Alderliefste, 8 December 2026.
+\bibitem{ABT}
+K. Ascher, L. Braune and A. Turchet, The Erd\H os--Ulam problem,
+Lang's conjecture and uniformity, Bull. Lond. Math. Soc.
+\textbf{52} (2020), 1053--1063. \arx{1901.02616}.
+\bibitem{Fal}
+G. Faltings, Endlichkeitss\"atze f\"ur abelsche Variet\"aten \"uber
+Zahlk\"orpern, Invent. Math. \textbf{73} (1983), 349--366.
+\bibitem{Laz}
+R. Lazarsfeld, \emph{Positivity in Algebraic Geometry I}, Springer, 2004.
+\bibitem{Marker}
+C. C. Chang and H. J. Keisler, \emph{Model Theory}, third edition,
+North-Holland, 1990.
+\bibitem{Maz}
+B. Mazur, \href{https://doi.org/10.1007/BF02684339}{Modular curves and
+the Eisenstein ideal}, Publ. Math. IH\'ES \textbf{47} (1977), 33--186.
+\bibitem{BL}
+OpenAI, \href{https://github.com/openai/math/blob/main/preprints/Vojtas-conjecture-and-strong-Bombieri-Lang-December-11-2026/paper.pdf}{\emph{Vojta's conjecture and strong Bombieri--Lang}},
+preprint, 11 December 2026.
+See also the \href{https://github.com/openai/math/blob/main/lean/docs/383.md}{scope note for family 383}.
+\bibitem{Qiu}
+J. Qiu, Infinite rational distance sets in affine general position:
+constructions in every dimension, \arx{2608.23529} (2026).
+\bibitem{Shaffaf}
+J. Shaffaf, \href{https://doi.org/10.1007/s00454-018-0003-3}{A solution
+of the Erd\H os--Ulam problem on rational distance sets assuming the
+Bombieri--Lang conjecture}, Discrete Comput. Geom. \textbf{60}
+(2018), 283--293.
+\bibitem{SZ}
+J. Solymosi and F. de Zeeuw,
+\href{https://doi.org/10.1007/s00454-009-9179-x}{On a question of
+Erd\H os and Ulam}, Discrete Comput. Geom. \textbf{43} (2010), 393--401.
+\bibitem{Tao}
+T. Tao, \href{https://terrytao.wordpress.com/2014/12/20/the-erdos-ulam-problem-varieties-of-general-type-and-the-bombieri-lang-conjecture/}{The Erd\H os--Ulam problem, varieties of general type, and the
+Bombieri--Lang conjecture}, 20 December 2014.
+\end{thebibliography}
+\end{document}
