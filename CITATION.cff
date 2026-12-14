@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite Zhang and Yang's paper when using this accompanying Lean development."
+title: "Rational distances and curves in arbitrary dimension — Lean formalization"
+type: software
+version: "1.0.0"
+authors:
+  - name: "RationalDistance formalization contributors"
+abstract: >-
+  Lean 4 proofs of the eight numbered results using explicit mathematical
+  interfaces. A separate library accepts twelve external inputs.
+preferred-citation:
+  type: unpublished
+  title: "Rational distances and curves in arbitrary dimension"
+  authors:
+    - family-names: Zhang
+      given-names: Yutong
+    - family-names: Yang
+      given-names: Yaoran
+  year: 2026
+  url: "https://github.com/yutongzhang-scu/rational-distance-sets"
+  license: "CC-BY-4.0"

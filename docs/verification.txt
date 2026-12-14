@@ -1,0 +1,267 @@
+Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+✔ [3156/3270] Built RationalDistance.SectionKernel (9.1s)
+✔ [3164/3270] Built RationalDistance.Cotangent (9.7s)
+✔ [3165/3270] Built RationalDistance.Audit (2.7s)
+✔ [3166/3270] Built RationalDistance.Basic (12s)
+✔ [3167/3270] Built RationalDistance.Ramification (17s)
+✔ [3168/3270] Built RationalDistance.Charts (21s)
+✔ [3169/3270] Built RationalDistance.Ultra (31s)
+✔ [3170/3270] Built RationalDistance.Coordinates (31s)
+✔ [3171/3270] Built RationalDistance.Examples (31s)
+✔ [3172/3270] Built RationalDistance.LocalExtension (23s)
+✔ [3173/3270] Built RationalDistance.Reduction (21s)
+✔ [3174/3270] Built RationalDistance.Shrink (22s)
+✔ [3175/3270] Built RationalDistance.Specialize (22s)
+✔ [3176/3270] Built RationalDistance.CircleChart (19s)
+✔ [3177/3270] Built RationalDistance.Hilbert (19s)
+✔ [3178/3270] Built RationalDistance.Vanishing (22s)
+✔ [3179/3270] Built RationalDistance.Dimension (19s)
+✔ [3180/3270] Built RationalDistance.Uniform (16s)
+✔ [3181/3270] Built RationalDistance.MainTheorem (19s)
+✔ [3182/3270] Built RationalDistance.OneDimensional (19s)
+✔ [3183/3270] Built RationalDistance.Ambient (18s)
+✔ [3184/3270] Built RationalDistance.CurveClosure (19s)
+✔ [3185/3270] Built RationalDistance.Components (21s)
+✔ [3186/3270] Built RationalDistance.GeometricMain (21s)
+✔ [3187/3270] Built RationalDistance.Lifts (16s)
+✔ [3188/3270] Built RationalDistance.CoordinateRing (18s)
+✔ [3189/3270] Built RationalDistance.QuadraticStep (29s)
+✔ [3190/3270] Built RationalDistance.QuadraticPrime (19s)
+✔ [3191/3270] Built RationalDistance.Tower (19s)
+✔ [3192/3270] Built RationalDistance.CurveInputs (18s)
+✔ [3193/3270] Built RationalDistance.Automorphisms (22s)
+✔ [3194/3270] Built RationalDistance.Completion (23s)
+✔ [3195/3270] Built RationalDistance.LocalDivision (23s)
+✔ [3196/3270] Built RationalDistance.DimensionDrop (21s)
+✔ [3197/3270] Built RationalDistance.SignLift (24s)
+✔ [3198/3270] Built RationalDistance.SquareDescent (28s)
+✔ [3199/3270] Built RationalDistance.Stalk (29s)
+✔ [3200/3270] Built RationalDistance.Transfer (21s)
+✔ [3201/3270] Built RationalDistance.PointStalk (20s)
+✔ [3202/3270] Built RationalDistance.Density (20s)
+✔ [3203/3270] Built RationalDistance.CurveModels (24s)
+✔ [3204/3270] Built RationalDistance.FiberPower (23s)
+✔ [3205/3270] Built RationalDistance.GeneralPosition (23s)
+✔ [3206/3270] Built RationalDistance.GeometricAut (25s)
+✔ [3207/3270] Built RationalDistance.Pluriform (25s)
+✔ [3208/3270] Built RationalDistance.GenericFiber (25s)
+✔ [3209/3270] Built RationalDistance.Chord (27s)
+✔ [3210/3270] Built RationalDistance.EllipticAut (22s)
+✔ [3211/3270] Built RationalDistance.MovingBase (24s)
+✔ [3212/3270] Built RationalDistance.Discrepancy (29s)
+✔ [3213/3270] Built RationalDistance.GeometricPrime (24s)
+✔ [3214/3270] Built RationalDistance.Exceptional (39s)
+✔ [3215/3270] Built RationalDistance.CommonDenominator (26s)
+✔ [3216/3270] Built RationalDistance.Isotropic (25s)
+✔ [3217/3270] Built RationalDistance.CurveZeros (22s)
+✔ [3218/3270] Built RationalDistance.SectionGrowth (23s)
+✔ [3219/3270] Built RationalDistance.OddCover (23s)
+✔ [3220/3270] Built RationalDistance.ZariskiFilter (23s)
+✔ [3221/3270] Built RationalDistance.IntegralProjection (23s)
+✔ [3222/3270] Built RationalDistance.Spread (22s)
+✔ [3223/3270] Built RationalDistance.Arcs (23s)
+✔ [3224/3270] Built RationalDistance.WeierstrassFractions (22s)
+✔ [3225/3270] Built RationalDistance.Moving (23s)
+✔ [3226/3270] Built RationalDistance.JointOpen (23s)
+✔ [3227/3270] Built RationalDistance.LocalOdd (24s)
+✔ [3228/3270] Built RationalDistance.CurveGerms (25s)
+✔ [3229/3270] Built RationalDistance.RealEquations (32s)
+✔ [3230/3270] Built RationalDistance.Projective (33s)
+✔ [3231/3270] Built RationalDistance.Incidence (31s)
+✔ [3232/3270] Built RationalDistance.FromGenerators (28s)
+✔ [3233/3270] Built RationalDistance.Tangent (24s)
+✔ [3234/3270] Built RationalDistance.Orders (22s)
+✔ [3235/3270] Built RationalDistance.Resolution (22s)
+✔ [3236/3270] Built RationalDistance.LocalCoordinates (21s)
+✔ [3237/3270] Built RationalDistance.Compare (18s)
+✔ [3238/3270] Built RationalDistance.GeometricLifts (18s)
+✔ [3239/3270] Built RationalDistance.PolarKernel (18s)
+✔ [3240/3270] Built RationalDistance.RationalClosure (22s)
+✔ [3241/3270] Built RationalDistance.Taylor (22s)
+✔ [3242/3270] Built RationalDistance.FiniteFields (23s)
+✔ [3243/3270] Built RationalDistance.Geometry (24s)
+✔ [3244/3270] Built RationalDistance.FiniteParameters (25s)
+✔ [3245/3270] Built RationalDistance.DescendLinear (26s)
+✔ [3246/3270] Built RationalDistance.Paper (17s)
+✔ [3247/3270] Built RationalDistance.Horizontal (17s)
+✔ [3248/3270] Built RationalDistance.ArcSpan (17s)
+✔ [3249/3270] Built RationalDistance.FiberCycles (17s)
+✔ [3250/3270] Built RationalDistance.GenericDominance (20s)
+✔ [3251/3270] Built RationalDistance.CycleSeries (16s)
+✔ [3252/3270] Built RationalDistance.ComplexEmbedding (16s)
+✔ [3253/3270] Built RationalDistance.CycleIntersection (16s)
+✔ [3254/3270] Built RationalDistance.ModelTransport (16s)
+✔ [3255/3270] Built RationalDistance.ProjectiveCovers (17s)
+✔ [3256/3270] Built RationalDistance.LangDescent (17s)
+✔ [3257/3270] Built RationalDistance.SmoothGerms (16s)
+✔ [3258/3270] Built RationalDistance.SmoothInput (17s)
+✔ [3259/3270] Built RationalDistance.ResolvedPairing (18s)
+✔ [3260/3270] Built RationalDistance.LowGenus (16s)
+✔ [3261/3270] Built RationalDistance.GraphClosure (17s)
+✔ [3262/3270] Built RationalDistance.Synthesis (15s)
+✔ [3263/3270] Built RationalDistance.CartierInput (17s)
+✔ [3264/3270] Built RationalDistance.References (14s)
+✔ [3265/3270] Built RationalDistance.Statements (15s)
+✔ [3266/3270] Built RationalDistance.Consequences (16s)
+✔ [3267/3270] Built RationalDistance (18s)
+✔ [3269/3270] Built WithExternal (17s)
+Build completed successfully (3270 jobs).
+Checked 2935 project declarations. External inputs 0.
+RDS.paper uses 0 external inputs.
+RDS.References.theorem_1_1 (sm : RDS.Chord.GenericSmooth RDS.Ultra.F) (tc : RDS.TangentCotangent RDS.Ultra.F)
+  (cl : RDS.References.Classification RDS.Ultra.F) (line : RDS.References.LineAction RDS.Ultra.F)
+  (ell : RDS.References.EllipticAction RDS.Ultra.F)
+  (form : RDS.Chord.FormalCoordinates RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (cal : RDS.Chord.ProjectiveCalculus RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (bc : RDS.Canonical.GroundChange RDS.Ultra.F) (fp : RDS.Ultra.ComplexFiberedPower) (lm : RDS.Ultra.LangMap)
+  (maz : RDS.References.MazurBound) (bl : RDS.Canonical.BombieriLang) (n : ℕ) (hn : 0 < n) : RDS.MainConclusion n
+RDS.References.theorem_1_2 (sm : RDS.Chord.GenericSmooth RDS.Ultra.F) (tc : RDS.TangentCotangent RDS.Ultra.F)
+  (cl : RDS.References.Classification RDS.Ultra.F) (line : RDS.References.LineAction RDS.Ultra.F)
+  (ell : RDS.References.EllipticAction RDS.Ultra.F)
+  (form : RDS.Chord.FormalCoordinates RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (cal : RDS.Chord.ProjectiveCalculus RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (bc : RDS.Canonical.GroundChange RDS.Ultra.F) (fp : RDS.Ultra.ComplexFiberedPower) (lm : RDS.Ultra.LangMap)
+  (maz : RDS.References.MazurBound) (bl : RDS.Canonical.BombieriLang) (n : ℕ) : ∃ b, RDS.ArithmeticStructure n b
+RDS.Birational.Model.proposition_2_1 {L R A : Type} [Field L] [Field R] [Algebra L R] {k : ℕ}
+  {Y : RDS.Birational.Model L R k} {U : RDS.GeneralTuples A} (S : Y.Series U) (p : Y.Positivity)
+  (I : RDS.Birational.Model.IncidenceBound S) (hk : 0 < k) (hb : Y.Big S.ref) :
+  ∀ᶠ (m : ℕ) in Filter.atTop,
+    ∀ᶠ (a : Fin m → A) in U.generic m,
+      ∀ (E : Type) [inst : Field E] [inst_1 : Algebra L E] (φ : R →ₐ[L] E) (Z : Y.Extension φ),
+        S.ramified a Z → RDS.Canonical.FieldGT L E
+RDS.References.theorem_3_1 {K : Type} [Field K] {d k : ℕ} [LinearOrder K] [IsStrictOrderedRing K]
+  {I : Ideal (RDS.Poly K d)} {p : RDS.Vec K d} {G : RDS.Gram K d}
+  (form : RDS.Chord.FormalCoordinates K (AlgebraicClosure K))
+  (cal : RDS.Chord.ProjectiveCalculus K (AlgebraicClosure K)) (hg : RDS.Positive G) (hi : I.IsPrime)
+  (hgi : RDS.Canonical.GeomPrime I) (hk : 2 ≤ k) (hd : Algebra.trdeg K (RDS.Poly K d ⧸ I) = ↑k)
+  (T : RDS.Chord.SmoothAt I p k) :
+  RDS.GeometricCovers (Matrix.map G ⇑(algebraMap K (AlgebraicClosure K))) (RDS.References.geometricPoints I) ⋯
+RDS.References.corollary_3_2 {K : Type} [Field K] {d : ℕ} [LinearOrder K] [IsStrictOrderedRing K] {G : RDS.Gram K d}
+  {S : Set (RDS.Vec K d)} (sm : RDS.Chord.GenericSmooth K) (form : RDS.Chord.FormalCoordinates K (AlgebraicClosure K))
+  (cal : RDS.Chord.ProjectiveCalculus K (AlgebraicClosure K)) (bc : RDS.Canonical.GroundChange K) (hg : RDS.Positive G)
+  (bl : RDS.AffineBL (RDS.Canonical.gt K)) (hc : RDS.Compatible G S) : Algebra.trdeg K (RDS.CoordRing (RDS.zar S)) ≤ 1
+RDS.Squares.lemma_4_1 {M : Type} [Field M] {I P : Type} [AddCommGroup P] (D : RDS.Squares.Divisors M I P) {Q U : Type}
+  [AddCommGroup Q] [AddCommGroup U] {g : Mˣ} {X : Type} [TopologicalSpace X] [PreconnectedSpace X] {K L G N : Type}
+  [Field K] [Field L] [Field N] [CharZero L] (T : RDS.Squares.ProductPicard P Q U X) (x : X)
+  (A : RDS.Squares.Fiber M I P D g Q) (B : RDS.Squares.Fiber M I P D g U) (hA : A.res = T.first x)
+  (hB : B.res = T.second) (he : ∀ (i : I), Even ((D.ord g) i)) (ha : ∃ a, A.atFiber = a ^ 2)
+  (hb : ∃ b, B.atFiber = b ^ 2) (S : RDS.Squares.Descent K M L G) (ι : N →+* M)
+  (fixed : ∀ (a : M), (∀ (σ : G), (S.act σ) a = a) ↔ a ∈ ι.range) (f : N) (hg : ι f = ↑g) (v : ↥S.R) (hv : ↑v = ι f)
+  (c : K) (hc : c ≠ 0) (hval : S.value v = S.incl c ^ 2) : ∃ b, f = b ^ 2
+RDS.References.proposition_4_2 {K : Type} [Field K] {d : ℕ} {G : RDS.Gram K d} {S : Set (RDS.Vec K d)} [CharZero K]
+  (sm : RDS.Chord.GenericSmooth K) (tc : RDS.TangentCotangent K) (cl : RDS.References.Classification K)
+  (line : RDS.References.LineAction K) (ell : RDS.References.EllipticAction K)
+  (hf : RDS.CurveFiniteness (RDS.Canonical.genus K)) (hc : RDS.Compatible G S)
+  (hd : Algebra.trdeg K (RDS.CoordRing S) ≤ 1) : RDS.Completion G S
+RDS.Ultra.lang_lemma_5_1 (fp : RDS.Ultra.ComplexFiberedPower) (lm : RDS.Ultra.LangMap)
+  (bc : RDS.Canonical.GroundChange RDS.Ultra.F) (bl : RDS.Canonical.BombieriLang) :
+  RDS.AffineBL (RDS.Canonical.gt RDS.Ultra.F)
+RDS.paper (sm : RDS.Chord.GenericSmooth RDS.Ultra.F) (tc : RDS.TangentCotangent RDS.Ultra.F)
+  (cl : RDS.References.Classification RDS.Ultra.F) (line : RDS.References.LineAction RDS.Ultra.F)
+  (ell : RDS.References.EllipticAction RDS.Ultra.F)
+  (form : RDS.Chord.FormalCoordinates RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (cal : RDS.Chord.ProjectiveCalculus RDS.Ultra.F (AlgebraicClosure RDS.Ultra.F))
+  (bc : RDS.Canonical.GroundChange RDS.Ultra.F) (fp : RDS.Ultra.ComplexFiberedPower) (lm : RDS.Ultra.LangMap)
+  (maz : RDS.References.MazurBound) (bl : RDS.Canonical.BombieriLang) (n : ℕ) (hn : 0 < n) :
+  ∃ b B,
+    RDS.ArithmeticStructure n b ∧
+      RDS.Presentation n b ∧
+        RDS.CurveCover n B ∧
+          RDS.EquationCover n B ∧
+            RDS.Extension n B ∧
+              ∀ (S : Set (RDS.Space n)),
+                RDS.RationalDistances S →
+                  Algebra.trdeg ℂ (RDS.CoordRing (RDS.zar (RDS.complexify ∘ RDS.coord '' S))) ≤ 1
+'RDS.main_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.Birational.Model.proposition_2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.References.theorem_3_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.References.corollary_3_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.Squares.lemma_4_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.References.proposition_4_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.Ultra.lang_lemma_5_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.References.theorem_1_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.References.theorem_1_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RDS.paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 2959 project declarations. External inputs 12.
+RDS.WithExternal.paper_under_BL uses 11 external inputs.
+RDS.WithExternal.paper uses 12 external inputs.
+RDS.WithExternal.theorem_1_1 uses 12 external inputs.
+RDS.WithExternal.theorem_1_2 uses 12 external inputs.
+RDS.Birational.Model.proposition_2_1 uses 0 external inputs.
+RDS.WithExternal.theorem_3_1 uses 2 external inputs.
+RDS.WithExternal.corollary_3_2 uses 4 external inputs.
+RDS.Squares.lemma_4_1 uses 0 external inputs.
+RDS.WithExternal.proposition_4_2 uses 5 external inputs.
+RDS.WithExternal.lemma_5_1 uses 3 external inputs.
+RDS.WithExternal.ultrapower_BL uses 4 external inputs.
+RDS.WithExternal.paper_under_BL (bl : Canonical.BombieriLang) (n : ℕ) (hn : 0 < n) :
+  ∃ b B,
+    ArithmeticStructure n b ∧
+      Presentation n b ∧
+        CurveCover n B ∧
+          EquationCover n B ∧
+            Extension n B ∧
+              ∀ (S : Set (Space n)),
+                RationalDistances S → Algebra.trdeg ℂ (CoordRing (zar (complexify ∘ coord '' S))) ≤ 1
+RDS.WithExternal.paper (n : ℕ) (hn : 0 < n) :
+  ∃ b B,
+    ArithmeticStructure n b ∧
+      Presentation n b ∧
+        CurveCover n B ∧
+          EquationCover n B ∧
+            Extension n B ∧
+              ∀ (S : Set (Space n)),
+                RationalDistances S → Algebra.trdeg ℂ (CoordRing (zar (complexify ∘ coord '' S))) ≤ 1
+RDS.WithExternal.theorem_1_1 (n : ℕ) (hn : 0 < n) : MainConclusion n
+RDS.WithExternal.theorem_1_2 (n : ℕ) (hn : 0 < n) : ∃ b, ArithmeticStructure n b ∧ Presentation n b
+RDS.WithExternal.total_degree (n : ℕ) (hn : 0 < n) :
+  ∃ B,
+    Extension n B ∧
+      ∀ (S : Set (Space n)),
+        RationalDistances S →
+          ∃ r V,
+            r ≤ B ∧
+              (∀ (i : Fin r), LowGenusCurve (V i) (hilbertDegree (V i))) ∧
+                ∑ i, hilbertDegree (V i) ≤ B ∧ ∀ x ∈ S, ∃ i, complexify (coord x) ∈ V i
+RDS.WithExternal.erdos_ulam {n : ℕ} (hn : 2 ≤ n) (S : Set (Space n)) (hs : RationalDistances S) : ¬Dense S
+'RDS.WithExternal.paper_under_BL' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RDS.Literature.classification,
+ RDS.Literature.ellipticAction,
+ RDS.Literature.fiberedPower,
+ RDS.Literature.genericSmooth,
+ RDS.Literature.langMap,
+ RDS.Literature.lineAction,
+ RDS.Literature.mazur,
+ RDS.Literature.pluricanonicalBaseChange,
+ RDS.Literature.projectiveCalculus,
+ RDS.Literature.smoothParameters,
+ RDS.Literature.tangentDuality]
+'RDS.WithExternal.paper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RDS.Literature.classification,
+ RDS.Literature.ellipticAction,
+ RDS.Literature.fiberedPower,
+ RDS.Literature.genericSmooth,
+ RDS.Literature.langMap,
+ RDS.Literature.lineAction,
+ RDS.Literature.mazur,
+ RDS.Literature.openAI,
+ RDS.Literature.pluricanonicalBaseChange,
+ RDS.Literature.projectiveCalculus,
+ RDS.Literature.smoothParameters,
+ RDS.Literature.tangentDuality]
+'RDS.WithExternal.theorem_3_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RDS.Literature.projectiveCalculus,
+ RDS.Literature.smoothParameters]
+'RDS.WithExternal.lemma_5_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ RDS.Literature.fiberedPower,
+ RDS.Literature.langMap,
+ RDS.Literature.pluricanonicalBaseChange]
+PASS. Checked 108 Lean sources, both axiom audits and the lockfile.
